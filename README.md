@@ -9,18 +9,13 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/GQnyHJNrze">
-    <img src="https://img.shields.io/badge/Discord-DDMS%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join DDMS Studio Discord" />
-  </a>
-  <a href="https://x.com/Makell_DDMS">
-    <img src="https://img.shields.io/badge/X-@Makell__DDMS-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow @Makell_DDMS on X" />
-  </a>
-  <a href="https://github.com/mcantuj/DDMS-Engine/releases">
-    <img src="https://img.shields.io/badge/Releases-Coming%20Soon-F27A1A?style=for-the-badge&logo=github&logoColor=white" alt="Releases" />
-  </a>
-  <a href="https://github.com/mcantuj/DDMS-Engine/issues">
-    <img src="https://img.shields.io/badge/Issues-Bug%20Reports%20%26%20Feedback-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Issues" />
-  </a>
+  <a href="https://discord.gg/GQnyHJNrze"><img src="./badge_discord.png" alt="Join DDMS Studio Discord" height="28" /></a>
+  &nbsp;
+  <a href="https://x.com/Makell_DDMS"><img src="./badge_x.png" alt="Follow @Makell_DDMS on X" height="28" /></a>
+  &nbsp;
+  <a href="https://github.com/DDMS-Studio/DDMS-Engine/releases"><img src="./badge_releases.png" alt="Releases Coming Soon" height="28" /></a>
+  &nbsp;
+  <a href="https://github.com/DDMS-Studio/DDMS-Engine/issues"><img src="./badge_issues.png" alt="Issues and Feedback" height="28" /></a>
 </p>
 
 ---
@@ -65,10 +60,15 @@ Real projects and stress-test builds rendered directly inside DDMS across 3D wor
 
 <table>
   <tr>
-    <td colspan="2" align="center">
-      <img src="./shot_city_showcase.png" alt="3D Rainy Neon City Showcase in DDMS Engine" width="95%" /><br/>
-      <strong>Real-Time 3D City Showcase</strong><br/>
-      <sub>Dynamic lighting, wet surface reflections, rain particles, and large-scale urban geometry</sub>
+    <td width="50%" align="center">
+      <img src="./shot_city_showcase.png" alt="3D Rainy Neon City Night Showcase in DDMS Engine" width="100%" /><br/>
+      <strong>Real-Time 3D City — Rainy Night</strong><br/>
+      <sub>Dynamic neon lighting, wet surface reflections &amp; rain particles</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./shot_city_day.png" alt="3D City Daytime Showcase in DDMS Engine" width="100%" /><br/>
+      <strong>Real-Time 3D City — Daytime</strong><br/>
+      <sub>Full-scale urban geometry, elevated transit &amp; procedural sky</sub>
     </td>
   </tr>
   <tr>
@@ -108,7 +108,7 @@ Real projects and stress-test builds rendered directly inside DDMS across 3D wor
 
 ### Downloads & 30-Day Free Trial
 
-The official **30-Day Free Trial** package for Windows is currently in final preparation and will be published right here under **[Releases](https://github.com/mcantuj/DDMS-Engine/releases)**. The 30-day timer activates offline the first time you launch the trial on your computer, with a clear days-remaining counter at the top of the studio window.
+The official **30-Day Free Trial** package for Windows is currently in final preparation and will be published right here under **[Releases](https://github.com/DDMS-Studio/DDMS-Engine/releases)** as well as in the **[DDMS Studio Discord](https://discord.gg/GQnyHJNrze)**. The 30-day timer activates offline the first time you launch the trial on your computer, with a clear days-remaining counter at the top of the studio window.
 
 Want to be notified the moment the trial goes live, grab step-by-step tutorials, or follow development closely?
 
@@ -119,7 +119,7 @@ Want to be notified the moment the trial goes live, grab step-by-step tutorials,
 
 Have a question, bug report, or feature suggestion once you try DDMS?
 1. Check existing discussions in the **[DDMS Studio Discord](https://discord.gg/GQnyHJNrze)**.
-2. Open a structured report in the **[Issues tab](https://github.com/mcantuj/DDMS-Engine/issues)** using our Bug Report or Feature Request template.
+2. Open a structured report in the **[Issues tab](https://github.com/DDMS-Studio/DDMS-Engine/issues)** using our Bug Report or Feature Request template.
 
 ---
 
